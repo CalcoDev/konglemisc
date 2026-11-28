@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://5cjl4iys7prw"]
+
+[ext_resource type="PackedScene" uid="uid://c7yp0f36mjjai" path="res://zaxd/models/fedor/fedor_parts.glb" id="1_parts"]
+
+[sub_resource type="Animation" id="Animation_bend_demo"]
+resource_name = "bend_demo"
+length = 2.0
+tracks/0/type = "rotation_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Visual/FedorParts/LeftArm/LeftUpperArm/LeftLowerArm")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1, 0.7, 1, 0, 0, 0.42261827, 0.9063078, 2, 1, 0, 0, 0, 1)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Visual/FedorParts/LeftLeg/LeftUpperLeg/LeftLowerLeg")
+tracks/1/interp = 1
+tracks/1/loop_wrap = false
+tracks/1/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1, 0.7, 1, 0.25881904, 0, 0, 0.9659258, 2, 1, 0, 0, 0, 1)
+tracks/2/type = "rotation_3d"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Visual/FedorParts/LeftLeg/LeftUpperLeg/LeftLowerLeg/LeftShoe")
+tracks/2/interp = 1
+tracks/2/loop_wrap = false
+tracks/2/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1, 0.7, 1, -0.13052619, 0, 0, 0.9914449, 2, 1, 0, 0, 0, 1)
+
+[sub_resource type="Animation" id="Animation_wave_demo"]
+resource_name = "wave_demo"
+length = 1.5
+tracks/0/type = "rotation_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Visual/FedorParts/LeftArm")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1, 0.45, 1, 0, 0, -0.38268343, 0.9238795, 1.5, 1, 0, 0, 0, 1)
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_fedor"]
+_data = {
+&"bend_demo": SubResource("Animation_bend_demo"),
+&"wave_demo": SubResource("Animation_wave_demo")
+}
+
+[node name="FedorRig" type="Node3D" unique_id=1108032133]
+
+[node name="Visual" parent="." unique_id=1235234841 instance=ExtResource("1_parts")]
+
+[node name="Hat" parent="Visual/FedorParts" parent_id_path=PackedInt32Array(1235234841, 2107366471) index="1" unique_id=565934416]
+transform = Transform3D(0.12856475, 0, -0.9917011, 0, 1, 0, 0.9917011, 0, 0.12856475, 0, 4.58, 0)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=865855699]
+libraries/ = SubResource("AnimationLibrary_fedor")
+
+[editable path="Visual"]
