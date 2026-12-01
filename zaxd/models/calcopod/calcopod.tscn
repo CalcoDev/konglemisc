@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://ci06bxunsj31l"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rfxvn"]
+albedo_color = Color(0.42352942, 0.60784316, 0.22352941, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lnc02"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vx0oi"]
+
+[node name="Calcopod" type="CSGBox3D" unique_id=755895598]
+size = Vector3(2, 2, 0.19921875)
+material = SubResource("StandardMaterial3D_rfxvn")
+
+[node name="LeftEye" type="CSGBox3D" parent="." unique_id=1099473346]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4225855, 0.3504405, 0.03898841)
+size = Vector3(0.42749023, 0.7692871, 0.19921875)
+material = SubResource("StandardMaterial3D_lnc02")
+
+[node name="LeftEyeWhite" type="CSGBox3D" parent="LeftEye" unique_id=1090966290]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.108551025, 0.28315735, 0.035904884)
+size = Vector3(0.21038818, 0.20297241, 0.19921875)
+material = SubResource("StandardMaterial3D_vx0oi")
+
+[node name="RightEye" type="CSGBox3D" parent="." unique_id=1082631947]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.47161007, 0.3504405, 0.03898841)
+size = Vector3(0.42749023, 0.7692871, 0.19921875)
+material = SubResource("StandardMaterial3D_lnc02")
+
+[node name="LeftEyeWhite" type="CSGBox3D" parent="RightEye" unique_id=176893880]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.108551025, 0.28315735, 0.035904884)
+size = Vector3(0.21038818, 0.20297241, 0.19921875)
+material = SubResource("StandardMaterial3D_vx0oi")
+
+[node name="Mouth" type="CSGBox3D" parent="." unique_id=1081789412]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.01647091, -0.5407016, 0.03898841)
+size = Vector3(1.3377686, 0.36071777, 0.19921875)
+material = SubResource("StandardMaterial3D_lnc02")

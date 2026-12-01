@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dqjbvwchollwq"
+path="res://.godot/imported/01_trial_work.wav-149905b0897b4ce71ddd5cc45d3ec788.sample"
+
+[deps]
+
+source_file="res://zaxd/sounds/story 1/01_trial_work.wav"
+dest_files=["res://.godot/imported/01_trial_work.wav-149905b0897b4ce71ddd5cc45d3ec788.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

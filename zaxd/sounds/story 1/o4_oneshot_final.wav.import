@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dop7ypxgkc33h"
+path="res://.godot/imported/o4_oneshot_final.wav-f6eeb1ce9bf3f445f9f697c04c6bca7f.sample"
+
+[deps]
+
+source_file="res://zaxd/sounds/story 1/o4_oneshot_final.wav"
+dest_files=["res://.godot/imported/o4_oneshot_final.wav-f6eeb1ce9bf3f445f9f697c04c6bca7f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
